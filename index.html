@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard de Combustibles RD</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <main class="dashboard">
+    <section class="hero">
+      <div>
+        <span class="tag">Dashboard interactivo</span>
+        <h1>Precios de Combustibles RD</h1>
+        <p>
+          Visualización de precios promedio por año y por mes usando datos cargados
+          directamente desde la aplicación.
+        </p>
+      </div>
+    </section>
+
+    <section class="cards">
+      <div class="card">
+        <h3>Gasolina Premium 2026</h3>
+        <p id="premiumActual">RD$ 296.78</p>
+      </div>
+
+      <div class="card">
+        <h3>Gasolina Regular 2026</h3>
+        <p id="regularActual">RD$ 278.44</p>
+      </div>
+
+      <div class="card">
+        <h3>Gasoil Regular 2026</h3>
+        <p id="gasoilActual">RD$ 229.11</p>
+      </div>
+
+      <div class="card">
+        <h3>GLP 2026</h3>
+        <p id="glpActual">RD$ 137.00</p>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-header">
+        <div>
+          <h2>Evolución anual de precios</h2>
+          <p>Compara el comportamiento de los combustibles desde 2019 hasta 2026.</p>
+        </div>
+
+        <select id="combustibleSelect">
+          <option value="GASOLINA PREMIUM">Gasolina Premium</option>
+          <option value="GASOLINA REGULAR">Gasolina Regular</option>
+          <option value="GASOIL REGULAR">Gasoil Regular</option>
+          <option value="GASOIL OPTIMO">Gasoil Óptimo</option>
+          <option value="GLP">GLP</option>
+        </select>
+      </div>
+
+      <canvas id="graficoAnual"></canvas>
+    </section>
+
+    <section class="grid">
+      <div class="panel">
+        <h2>Promedio mensual 2026</h2>
+        <p>Comparación de combustibles por mes.</p>
+        <canvas id="graficoMensual"></canvas>
+      </div>
+
+      <div class="panel">
+        <h2>Distribución de precios 2026</h2>
+        <p>Vista rápida de los combustibles principales.</p>
+        <canvas id="graficoCircular"></canvas>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="app.js"></script>
+
+  <footer class="footer">
+    <div class="footer-content">
+        <h3>Dashboard de Combustibles RD</h3>
+
+        <p>
+            Sistema interactivo de visualización de datos y análisis de precios
+            utilizando gráficos dinámicos integrados en la aplicación.
+        </p>
+
+        <div class="footer-info">
+            <span><strong>Autor:</strong> Abimael Perez Hernandez</span>
+            <span><strong>Matrícula:</strong> 100690670</span>
+        </div>
+
+        <p class="copyright">
+            © 2026 Todos los derechos reservados
+        </p>
+    </div>
+</footer>
+</body>
+</html>
